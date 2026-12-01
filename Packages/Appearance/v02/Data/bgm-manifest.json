@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "source": "Suno official WAV downloads from existing Music project browser",
+  "processing": "Byte-identical copies, renamed only. No trimming, added silence, gain, transcoding or loop editing.",
+  "verified": "Read all PCM frames and checked duration, metadata and SHA256 against downloaded originals. Unity integration pending.",
+  "tracks": [
+    {
+      "id": "bgm_map_shanhe_manxing",
+      "name": "山河慢行 · 探索",
+      "category": "map",
+      "songId": "33ea3c29-1255-4ea4-aa4b-11dc694450cc",
+      "file": "Assets/bgm_map_shanhe_manxing.wav",
+      "sourcePage": "https://suno.com/song/33ea3c29-1255-4ea4-aa4b-11dc694450cc",
+      "sourceDownloadName": "山河慢行 · 探索.wav",
+      "sampleRate": 48000,
+      "channels": 2,
+      "bitsPerSample": 16,
+      "durationSeconds": 196.8,
+      "bytes": 37799418,
+      "sha256": "6a9c61626cdc2e6d6b8669cae4a746d1f98fb6e8cc98e2aa37420cc588d6e61c",
+      "peakDbFS": -1.733,
+      "defaultUnlocked": true,
+      "audioEdited": false
+    },
+    {
+      "id": "bgm_battle_jianchu_jianghu",
+      "name": "剑出江湖 · 战斗",
+      "category": "battle",
+      "songId": "79ee4cd8-4ea7-469d-a63a-b2f242821405",
+      "file": "Assets/bgm_battle_jianchu_jianghu.wav",
+      "sourcePage": "https://suno.com/song/79ee4cd8-4ea7-469d-a63a-b2f242821405",
+      "sourceDownloadName": "剑出江湖 · 战斗.wav",
+      "sampleRate": 48000,
+      "channels": 2,
+      "bitsPerSample": 16,
+      "durationSeconds": 152.4,
+      "bytes": 29274618,
+      "sha256": "fef110d93a695d411009741c583e1dc825a875ad5be693bdbff720d75973244d",
+      "peakDbFS": -0.148,
+      "defaultUnlocked": true,
+      "audioEdited": false
+    }
+  ]
+}

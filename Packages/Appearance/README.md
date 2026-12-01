@@ -1,10 +1,12 @@
-# 战斗皮肤与整套卡牌风格
+# 卡面与分类 BGM
 
-2026-11-24 · v01
+2026-12-01 · 当前版本 v02
 
-- [完整需求与美术资源包](v01/Wuxia_AppearanceUI_Art_v01.zip)
-- [需求文档](v01/Requirements/外观系统需求.md)
-- [组件说明](v01/README.md)
-- [Prefab组装与预览说明](v01/Documentation/Prefab组装与预览说明.md)
+- [完整需求、美术及两首完整版WAV](v02/Wuxia_CardFace_BGM_Requirements_Art_Audio_v02.zip)
+- [页面改造需求：卡面／BGM](v02/Requirements/卡面与分类BGM需求.md)
+- [两首BGM替换需求](v02/Requirements/BGM替换需求.md)
+- [交付与版本说明](v02/README.md)
 
-两类外观分别配置和保存，已获取的可以自由替换。窗口以Unity组件与Prefab组装，预览使用真实战斗及卡牌Prefab，不包含浏览器示例皮肤图片和预览截图。当前为需求及美术交付，实际Unity接入待执行。
+卡面切换整套卡牌外观；BGM按地图、战斗分类展示已解锁曲目，支持试听及拖动播放进度，不提供音量调节。移除玩家战斗背景切换。地图默认音乐替换为《山河慢行 · 探索》，战斗替换为《剑出江湖 · 战斗》，正式WAV保留原曲，不做特殊处理。
+
+v02替代v01相关需求和早期出战卡组草稿。v01保留历史参考。当前仅交付需求与资源，Unity实现待执行。
