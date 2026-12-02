@@ -45,3 +45,4 @@
 - [山道暮色战斗页面替换包 v03](Packages/BattlePage/v03/README.md)（主角入镜、单双敌站位和召唤接入约定）
 - [山道暮色战斗人物动画接入包 v01](Packages/BattleAnimation/v01/README.md)（待机、原地攻击与受击）
 - [山道暮色战斗特效接入包 v01](Packages/BattleVfx/v01/README.md)（六种通用特效与事件映射）
+- [任务状态浮层交付包 v01](Packages/QuestToast/v01/README.md)（三态提示与右侧滑入滑出动画）
