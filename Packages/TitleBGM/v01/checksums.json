@@ -1,0 +1,18 @@
+[
+  {
+    "sha256": "04bad91a2adea119d2e73486581200bccbb106a4f72368fe879af410a7d7a3fd",
+    "file": "首页音乐接入需求.md"
+  },
+  {
+    "sha256": "c01cdef186634ccbb9c5952ce2fc944045978cc72d2263c9eaf4149c253de007",
+    "file": "manifest.json"
+  },
+  {
+    "sha256": "9ce909cd814749b685de354ea11869c2d776ed0031595f68d6238338f8ddeea6",
+    "file": "README.md"
+  },
+  {
+    "sha256": "835ef0d0397247597bf4835734b144df74dc96293aadb52f49f20819724243a6",
+    "file": "Assets/bgm_title_tuimen_jianjianghu.mp3"
+  }
+]

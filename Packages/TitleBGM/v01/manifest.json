@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "id": "bgm_title_tuimen_jianjianghu",
+  "name": "推门见江湖 · 首页",
+  "selectedVersion": 1,
+  "sourcePage": "https://suno.com/song/66848868-6636-4603-bc25-b8ca3e050e9d",
+  "sourceDownloadName": "推门见江湖 · 首页.mp3",
+  "file": "Assets/bgm_title_tuimen_jianjianghu.mp3",
+  "format": "MP3 (official Suno download)",
+  "durationSeconds": 202.76,
+  "bytes": 4875936,
+  "sha256": "835ef0d0397247597bf4835734b144df74dc96293aadb52f49f20819724243a6",
+  "audioStream": "Stream #0:0: Audio: mp3 (mp3float), 48000 Hz, stereo, fltp, 191 kb/s, start 0.023021",
+  "processing": "Renamed byte-identical copy. No trimming, silence, gain, normalization, transcoding or loop editing.",
+  "verification": "Full FFmpeg decode succeeded; SHA256 equals downloaded original. Unity integration pending.",
+  "wavStatus": "Not delivered: Suno WAV preparation did not produce a local WAV; usable original MP3 supplied."
+}
